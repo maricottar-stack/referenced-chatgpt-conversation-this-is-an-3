@@ -1,0 +1,16 @@
+.home-groups { display: grid; gap: 26px; }
+.home-group > header { margin: 0 3px 11px; }
+.home-group > header h2 { margin: 0; color: var(--hu-blue-deep); font-size: 18px; letter-spacing: -.025em; }
+.home-group > header p { margin: 4px 0 0; color: var(--hu-muted); font-size: 12px; line-height: 1.4; }
+.home-group .shortcut-card { min-height: 88px; }
+.platform-highlight { margin-top: 26px; }
+
+@media (max-width: 390px) {
+  .home-hero { min-height: 445px; }
+  .hero-title { padding-top: 34px; }
+  .hero-description { margin-top: 20px; }
+  .hospital-scene { top: 10px; transform: scale(.9); transform-origin: right center; }
+  .home-groups { gap: 22px; }
+  .home-group > header h2 { font-size: 17px; }
+  .home-group .shortcut-card { min-height: 84px; }
+}

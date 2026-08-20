@@ -1,0 +1,37 @@
+.contracheque-page .contracheque-hero { padding-bottom: 22px; }
+.pay-primary { display: grid; grid-template-columns: 58px minmax(0,1fr) 24px; align-items: center; gap: 14px; min-height: 92px; margin: 0 3px 14px; padding: 14px 17px; color: #fff; border-radius: 16px; background: linear-gradient(125deg,var(--hu-green),#087a45); box-shadow: 0 10px 24px rgba(7,148,71,.2); text-decoration: none; }
+.pay-primary > span { display: grid; place-items: center; width: 58px; height: 58px; padding: 7px; border-radius: 13px; background: #fff; }
+.pay-primary > span img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.pay-primary small { display: block; color: rgba(255,255,255,.8); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+.pay-primary strong { display: block; margin-top: 2px; color: #fff; font-size: 18px; }
+.pay-primary p { margin: 3px 0 0; color: #fff; font-size: 11px; }
+.pay-primary > svg { width: 21px; }
+.pay-primary:active { transform: scale(.985); }
+
+.contracheque-page .pay-card { padding: 15px; }
+.contracheque-page .pay-summary ul { gap: 9px 13px; margin-top: 13px; }
+.contracheque-page .pay-summary li { align-items: center; }
+.contracheque-page .pay-access { align-items: center; }
+.contracheque-page .pay-access-link { color: inherit; text-decoration: none; cursor: pointer; }
+.contracheque-page .pay-access-link:hover { border-color: #bcdaca; box-shadow: var(--hu-shadow-md); transform: translateY(-2px); }
+.contracheque-page .pay-access-link:active { transform: scale(.992); }
+.contracheque-page .pay-access-link > div { min-width: 0; }
+.contracheque-page .pay-access-link header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.contracheque-page .pay-access-link header h2 { margin: 0; }
+.contracheque-page .pay-access-link header > span { display: flex; align-items: center; gap: 5px; color: var(--hu-green); font-size: 10px; font-weight: 800; white-space: nowrap; }
+.contracheque-page .pay-access-link header svg { width: 14px; height: 14px; }
+.contracheque-page .pay-steps { position: relative; margin-top: 14px; }
+.contracheque-page .pay-steps::before { position: absolute; content: ""; left: 17%; right: 17%; top: 17px; height: 2px; background: #dfece4; }
+.contracheque-page .pay-steps > div { position: relative; z-index: 1; }
+.contracheque-page .step-icon { width: 36px; height: 36px; color: #fff; background: var(--hu-green); }
+.contracheque-page .step-icon b { color: #fff; font-size: 13px; letter-spacing: 0; }
+.contracheque-page .pay-steps p { margin: 8px 1px 0; font-size: 10px; }
+.pay-availability { display: flex; align-items: center; gap: 12px; margin: 0 3px; padding: 13px 16px; color: var(--hu-ink); border-radius: 12px; background: var(--hu-green-soft); }
+.pay-availability svg { flex: 0 0 auto; width: 23px; color: var(--hu-green); }
+.pay-availability p { margin: 0; font-size: 11px; line-height: 1.45; }
+
+@media (max-width: 370px) {
+  .pay-primary { grid-template-columns: 50px minmax(0,1fr) 20px; padding-inline: 13px; }
+  .pay-primary > span { width: 48px; height: 48px; }
+  .contracheque-page .pay-summary ul { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,63 @@
+.skip-link {
+  position: fixed;
+  z-index: 999;
+  top: max(8px, env(safe-area-inset-top));
+  left: 12px;
+  padding: 10px 14px;
+  color: #fff;
+  border-radius: 10px;
+  background: var(--hu-blue-deep);
+  text-decoration: none;
+  font-weight: 700;
+  transform: translateY(-160%);
+  transition: transform .16s ease;
+}
+
+.skip-link:focus { transform: translateY(0); }
+#conteudo-principal:focus { outline: 0; }
+button, [role="button"], a { cursor: pointer; }
+.food-benefit-nav { padding-top: env(safe-area-inset-top); }
+.food-benefit-nav > a, .food-benefit-nav > button { flex: 0 0 auto; }
+
+.shortcut-card,
+.beneficio-card,
+.platform-highlight,
+.document-card,
+.food-action,
+.food-help,
+.course-small-card,
+.course-help,
+.required-enap-card,
+.required-courses-help,
+.training-card,
+.training-help,
+.digital-card > a,
+.teams-help,
+.sougov-link { min-height: 48px; }
+
+.sector-card > button,
+.vacation-topic > button,
+.calendar-cards > article > button { cursor: pointer; }
+.teams-help { color: inherit; }
+
+@media (max-width: 540px) {
+  body { background: #fff; }
+  .app-shell { width: 100%; max-width: none; box-shadow: none; }
+  .food-benefit-nav > a, .food-benefit-nav > button { width: 48px; height: 48px; }
+  .digital-card > a { min-height: 44px; }
+  .shortcut-card,
+  .beneficio-card,
+  .document-card,
+  .food-action,
+  .food-help,
+  .course-small-card,
+  .course-help,
+  .training-card,
+  .teams-help { -webkit-user-select: none; user-select: none; }
+}
+
+@media (max-width: 360px) {
+  .food-brand { transform: scale(.9); }
+  .food-benefit-nav > a, .food-benefit-nav > button { width: 44px; height: 44px; }
+  .contacts-tools { gap: 8px; }
+}

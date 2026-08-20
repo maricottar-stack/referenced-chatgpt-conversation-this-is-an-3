@@ -1,0 +1,38 @@
+.experience-progress {
+  position: sticky;
+  z-index: 20;
+  top: 0;
+  padding: max(9px, env(safe-area-inset-top)) 14px 10px;
+  border-bottom: 1px solid #dfe8e5;
+  background: rgba(255,255,255,.96);
+  box-shadow: 0 5px 18px rgba(5,47,114,.07);
+  backdrop-filter: blur(12px);
+}
+.experience-progress__overview { display: block; margin-bottom: 7px; color: var(--hu-green); text-align: center; text-decoration: none; font-size: 11px; font-weight: 800; }
+.experience-progress ol { position: relative; display: grid; grid-template-columns: repeat(4,1fr); margin: 0; padding: 0; list-style: none; }
+.experience-progress ol::before { position: absolute; content: ""; left: 12.5%; right: 12.5%; top: 13px; height: 2px; background: #dce6e1; }
+.experience-progress li { position: relative; z-index: 1; }
+.experience-progress a { display: grid; justify-items: center; gap: 4px; color: #6c7b91; text-decoration: none; font-size: 9px; line-height: 1.1; }
+.experience-progress b { display: grid; place-items: center; width: 27px; height: 27px; color: #607088; border: 2px solid #dce6e1; border-radius: 50%; background: #fff; }
+.experience-progress .completed b { color: #fff; border-color: var(--hu-green); background: var(--hu-green); }
+.experience-progress .current a { color: var(--hu-blue-deep); font-weight: 800; }
+.experience-progress .current b { color: #fff; border-color: var(--hu-blue); background: var(--hu-blue); box-shadow: 0 0 0 4px var(--hu-blue-soft); }
+
+/* Remove explanations repeated elsewhere in the same step. */
+.task-plan-page .plan-includes,
+.first-evaluation-page .evaluation-features > section:nth-child(2),
+.second-evaluation-page .second-features,
+.final-result-page .final-how { display: none; }
+.first-evaluation-page .evaluation-features { grid-template-columns: 1fr; }
+.first-evaluation-page .evaluation-features > section { min-height: 0; }
+.task-plan-page .task-plan-feature,
+.first-evaluation-page .evaluation-features,
+.second-evaluation-page .considerations,
+.final-result-page .possible-results { margin-top: 18px; }
+.task-plan-policy { min-height: 64px; }
+
+@media (max-width: 390px) {
+  .experience-progress { padding-inline: 8px; }
+  .experience-progress a { font-size: 8px; }
+  .experience-progress b { width: 25px; height: 25px; }
+}

@@ -1,0 +1,29 @@
+.hazard-page .hazard-hero { padding-bottom: 26px; }
+.hazard-highlight--simple { grid-template-columns: 70px minmax(0,1fr); gap: 16px; padding: 17px; border-color: #cce7d6; background: linear-gradient(120deg,#edf8f1,#f9fcfa); }
+.hazard-highlight--simple .hazard-megaphone { width: 66px; height: 66px; color: var(--hu-green); background: #fff; box-shadow: 0 4px 12px rgba(5,47,114,.07); }
+.hazard-highlight--simple .hazard-megaphone svg { width: 37px; height: 37px; fill: none; }
+.hazard-highlight--simple small { display: block; margin-bottom: 4px; color: var(--hu-green); font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; }
+.hazard-highlight--simple h2 { color: var(--hu-blue-deep); font-size: 19px; line-height: 1.2; }
+.hazard-highlight--simple p { margin-top: 6px; }
+.hazard-highlight--simple .hazard-file { display: none; }
+
+.hazard-process { padding-top: 22px; }
+.hazard-process ol { gap: 8px; margin-left: 19px; padding-left: 20px; }
+.hazard-process ol::before { bottom: 42px; }
+.hazard-process li { grid-template-columns: 54px minmax(0,1fr); min-height: 78px; padding: 10px 14px 10px 10px; }
+.hazard-process li > b { position: absolute; z-index: 2; left: -34px; display: grid; place-items: center; width: 24px; height: 24px; color: #fff; border-radius: 50%; background: var(--hu-green); font-size: 11px; }
+.hazard-process li::before { left: -20px; width: 20px; }
+.hazard-process li > span { width: 52px; height: 52px; }
+.hazard-process li > span svg { width: 29px; height: 29px; }
+.hazard-process h3 { margin-bottom: 4px; }
+.hazard-process li p { font-size: 11px; }
+.hazard-note { margin-top: 16px; }
+.hazard-help { min-height: 82px; }
+
+@media (max-width: 390px) {
+  .hazard-highlight--simple { grid-template-columns: 58px minmax(0,1fr); }
+  .hazard-highlight--simple .hazard-megaphone { width: 56px; height: 56px; }
+  .hazard-highlight--simple h2 { font-size: 17px; }
+  .hazard-process li { grid-template-columns: 48px minmax(0,1fr); }
+  .hazard-process li > span { width: 46px; height: 46px; }
+}

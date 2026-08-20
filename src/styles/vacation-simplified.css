@@ -1,0 +1,18 @@
+.vacation-page--simple .vacation-hero { padding-top: 34px; padding-bottom: 28px; }
+.vacation-page--simple .vacation-hero p { margin: 14px 0 0; color: var(--hu-muted); font-size: 13px; line-height: 1.5; }
+.vacation-page--simple .vacation-topic > button { min-height: 86px; }
+.vacation-page--simple .vacation-topic > button > span { width: 58px; height: 58px; }
+.vacation-page--simple .vacation-topic > button > span svg { width: 31px; height: 31px; }
+.vacation-page--simple .vacation-topic h2 { font-size: 17px; }
+.vacation-page--simple .vacation-topic.open { border-bottom-width: 5px; }
+.vacation-page--simple .vacation-request ol { margin-top: 0; }
+.vacation-page--simple .vacation-request > a { min-height: 48px; }
+.vacation-page--simple .deadline-note { align-items: center; font-size: 11px; }
+
+@media (max-width: 500px) {
+  .vacation-page--simple .vacation-hero { grid-template-columns: 105px minmax(0,1fr); min-height: 165px; }
+  .vacation-page--simple .vacation-hero > span { width: 105px; height: 105px; }
+  .vacation-page--simple .vacation-hero h1 { font-size: 32px; }
+  .vacation-page--simple .vacation-topic > button { grid-template-columns: 58px minmax(0,1fr) 20px; min-height: 78px; }
+  .vacation-page--simple .vacation-topic > button > span { width: 54px; height: 54px; }
+}

@@ -1,0 +1,13 @@
+import { AlertTriangle, CalendarDays, ChevronLeft, ChevronRight, ExternalLink, GraduationCap, Headphones, Home, Plane, Presentation, Timer } from 'lucide-react'
+import { Link, useNavigate } from 'react-router-dom'
+
+const options = [
+  { title:'CAPACITAÇÃO INTERNA', days:'30 dias', icon:Presentation, tone:'green', url:'https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/huap-uff/acesso-a-informacao/documentos-institucionais/procedimentos-operacionais-padrao-pops/pop-realizacao-de-acoes-de-capacitacao-interna-huap.pdf' },
+  { title:'CAPACITAÇÃO NO PAÍS', days:'30 dias', icon:Plane, tone:'orange', url:'https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/huap-uff/acesso-a-informacao/documentos-institucionais/procedimentos-operacionais-padrao-pops/pop-afastamento-para-participacao-em-capacitacao-externa-huap-1.pdf' },
+  { title:'CAPACITAÇÃO NO EXTERIOR', days:'60 dias', icon:GraduationCap, tone:'blue', url:'https://www.gov.br/hubrasil/pt-br/acesso-a-informacao/boletim-de-servico/sede/2024/anexos-2024/pop_dgp_10-pedido-de-afastamento-do-pais' },
+]
+
+export function Capacitacoes(){
+  const navigate=useNavigate()
+  return <section className="training-page"><div className="training-red"/><div className="training-dots"/><nav className="food-benefit-nav"><button onClick={()=>navigate(-1)} aria-label="Voltar"><ChevronLeft/></button><div className="food-brand"><b><em>HU</em>BRASIL</b><small>HOSPITAIS UNIVERSITÁRIOS FEDERAIS</small></div><Link to="/" aria-label="Início"><Home/></Link></nav><header className="training-hero"><span><CalendarDays/><Timer/></span><div><p>Atenção, trabalhador HUBRASIL</p><h1>FIQUE ATENTO <strong>AOS PRAZOS!</strong></h1><b><GraduationCap/> para solicitações de capacitação</b><small>Acesse os documentos e siga o passo-a-passo!</small><i/></div></header><div className="training-options">{options.map(item=><a className={`training-card ${item.tone}`} href={item.url||'#documentos'} target={item.url?'_blank':undefined} rel={item.url?'noopener noreferrer':undefined} onClick={event=>{if(!item.url)event.preventDefault()}} key={item.title}><span><item.icon/></span><div><h2>{item.title}</h2><p>Antecedência mínima</p><strong>{item.days}</strong></div><i><ChevronRight/></i></a>)}</div><aside className="training-warning"><AlertTriangle/><p>Solicitações enviadas fora do prazo podem <strong>inviabilizar</strong> a participação na capacitação.</p></aside><a className="training-help" href="https://teams.microsoft.com/v2/" target="_blank" rel="noopener noreferrer"><span><Headphones/></span><div><h2>Precisa de atendimento rápido?</h2><p>Utilize nosso canal institucional<br/>de atendimento via Teams.</p></div><i><ExternalLink/></i></a><div className="training-footer"/></section>
+}
